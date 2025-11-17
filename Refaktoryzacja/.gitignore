@@ -1,0 +1,52 @@
+# Visual Studio / .NET common ignores
+# Build folders
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.cache
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Test output
+TestResults/
+
+# Publish
+publish/
+
+# Logs and databases
+*.log
+*.db
+*.dbmdl
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Resharper
+_ReSharper*/
+
+# Others
+*.pdb
+*.mdb
+*.opendb
+*.vsix
+*.dotCover
